@@ -1,0 +1,8 @@
+title: 明心書屋公益學習筆記
+description: 佛經導讀、常用咒語速查、傳統風水基礎、紫微斗數入門路線與每日迴向文公益整理
+theme: jekyll-theme-cayman
+lang: zh-TW
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+show_downloads: false
